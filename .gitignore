@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.claude/
+
+# Documentation personnelle : gardée sur cet ordinateur, jamais envoyée sur GitHub
+README.md
+MODIFIER.md
