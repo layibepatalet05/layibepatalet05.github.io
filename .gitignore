@@ -8,6 +8,5 @@ dist/
 Thumbs.db
 .claude/
 
-# Documentation personnelle : gardée sur cet ordinateur, jamais envoyée sur GitHub
-README.md
+# Guide de modification personnel : gardé sur cet ordinateur, jamais envoyé sur GitHub
 MODIFIER.md
