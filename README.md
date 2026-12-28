@@ -20,58 +20,6 @@ Le portfolio est organisé en plusieurs pages :
 | **Contenus** | Communication digitale et chaîne YouTube MARVELOUS TECHNOLOGY |
 | **Contact** | Coordonnées professionnelles et formulaire de contact |
 
-## Fonctionnalités
-
-- Site bilingue **français / anglais**
-- Thème **sombre** et **clair**
-- Mise en page **responsive**, du smartphone au grand écran
-- Navigation multi-pages avec transitions animées
-- Études de cas des projets accessibles par lien direct
-- **Accessibilité** : navigation au clavier, focus visible, textes alternatifs, respect du réglage « réduire les animations »
-- **Sécurité** : politique de sécurité du contenu (CSP) stricte, aucune dépendance à un service tiers au chargement
-- **Référencement** : métadonnées, aperçu de partage (Open Graph) et données structurées
-
-## Technologies
-
-- [React](https://react.dev/) et [TypeScript](https://www.typescriptlang.org/)
-- [Vite](https://vite.dev/) pour la compilation
-- [Tailwind CSS](https://tailwindcss.com/) pour la mise en forme
-- [Motion](https://motion.dev/) pour les animations
-- [Lucide](https://lucide.dev/) pour les icônes
-- Police JetBrains Mono, hébergée avec le site
-- Déploiement continu sur **GitHub Pages** avec **GitHub Actions**
-
-## Lancer le projet en local
-
-Prérequis : [Node.js](https://nodejs.org/) 20 ou version plus récente.
-
-```bash
-npm install       # installer les dépendances
-npm run dev       # serveur de développement : http://localhost:5173
-npm run build     # vérification et compilation de la version de production
-npm run preview   # aperçu de la version compilée : http://localhost:4173
-```
-
-## Structure du projet
-
-```
-src/
-├── data/         contenu du site (profil, expérience, compétences, projets…)
-├── i18n/         textes de l'interface en français et en anglais
-├── components/   sections et éléments d'interface
-├── pages/        page d'accueil et pages intérieures
-├── lib/          navigation entre les pages et utilitaires
-└── hooks/        thème et effets d'interface
-public/           images, CV et certificats
-.github/          workflow de déploiement
-```
-
-Le contenu est séparé du code : il est regroupé dans `src/data/`, ce qui permet de le mettre à jour sans modifier les composants.
-
-## Déploiement
-
-Chaque envoi sur la branche `main` déclenche le workflow `.github/workflows/deploy.yml`, qui compile le site et le publie sur GitHub Pages.
-
 ## Confidentialité
 
 Les projets réalisés en contexte professionnel sont présentés de façon générale et anonymisée. Ce dépôt ne contient aucun document interne, nom de client, adresse IP, résultat d'audit ni configuration de sécurité.
